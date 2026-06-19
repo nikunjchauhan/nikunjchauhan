@@ -242,9 +242,8 @@ Laravel • Vue.js • MySQL
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/nikunjchauhan
-- LinkedIn: [Your LinkedIn Profile]
-- Portfolio: [Your Portfolio Website]
-- Upwork: [Your Upwork Profile]
+- LinkedIn: https://www.linkedin.com/in/nikunj-chauhan
+- Upwork: https://www.upwork.com/freelancers/~01d3587b4fe4436fa5?mp_source=share
 
 ---
 
