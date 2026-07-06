@@ -59,6 +59,7 @@ My experience spans multiple industries including:
 
 - MySQL
 - MongoDB
+- PostgresSQL
 
 ### Cloud & DevOps
 
