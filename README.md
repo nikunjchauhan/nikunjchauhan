@@ -12,7 +12,7 @@ Building scalable SaaS platforms, ERP systems, marketplaces, fintech products, a
 
 ## 🚀 About Me
 
-I'm a Full-Stack Software Engineer with 8+ years of experience designing, developing, and deploying scalable web applications, SaaS products, ERP systems, eCommerce platforms, and REST APIs.
+I'm a Full-Stack Software Engineer with 9+ years of experience designing, developing, and deploying scalable web applications, SaaS products, ERP systems, eCommerce platforms, and REST APIs.
 
 I specialize in transforming business requirements into secure, high-performance, and maintainable software solutions.
 
