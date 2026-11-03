@@ -5,7 +5,7 @@ Senior Full-Stack Software Engineer | Laravel | Vue.js | Node.js | SaaS | ERP | 
 </h3>
 
 <p align="center">
-Building scalable SaaS platforms, ERP systems, marketplaces, fintech products, and enterprise applications for 8+ years.
+Building scalable SaaS platforms, ERP systems, marketplaces, fintech products, and enterprise applications for 9+ years.
 </p>
 
 ---
